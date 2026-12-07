@@ -1,0 +1,60 @@
+{
+  "keys": [
+    {
+      "key": "ONLY-OWIV-G4CD-U50W",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:23.902Z",
+      "expiresAt": "2027-01-06T18:42:23.902Z",
+      "usedBy": "sidmoha-sidmo",
+      "isActive": true
+    },
+    {
+      "key": "ONLY-SLWE-1GQ7-LMO3",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:29.329Z",
+      "expiresAt": "2027-01-06T18:42:29.329Z",
+      "usedBy": null,
+      "isActive": true
+    },
+    {
+      "key": "ONLY-Q999-NNR8-PNSQ",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:30.265Z",
+      "expiresAt": "2027-01-06T18:42:30.265Z",
+      "usedBy": null,
+      "isActive": true
+    },
+    {
+      "key": "ONLY-EVBS-YFQN-5GOU",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:30.777Z",
+      "expiresAt": "2027-01-06T18:42:30.777Z",
+      "usedBy": null,
+      "isActive": true
+    },
+    {
+      "key": "ONLY-L0D7-R2CY-81VT",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:30.944Z",
+      "expiresAt": "2027-01-06T18:42:30.944Z",
+      "usedBy": null,
+      "isActive": true
+    },
+    {
+      "key": "ONLY-GKXF-AY0J-IOXV",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:31.114Z",
+      "expiresAt": "2027-01-06T18:42:31.114Z",
+      "usedBy": null,
+      "isActive": true
+    },
+    {
+      "key": "ONLY-NNJH-XDAJ-GMXR",
+      "duration": 30,
+      "createdAt": "2026-12-07T18:42:31.289Z",
+      "expiresAt": "2027-01-06T18:42:31.289Z",
+      "usedBy": null,
+      "isActive": true
+    }
+  ]
+}
